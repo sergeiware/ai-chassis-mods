@@ -51,7 +51,7 @@ const chipKeys = (tree: unknown) =>
 const MANY_ORDER = [
   "chip:injection:idle-nudge",
   "chip:injection:compact",
-  "chip:reload:beads-ui",
+  "chip:reload:magist",
   "chip:reload:ai-harness",
   "chip:check-in:goal",
 ];
@@ -66,11 +66,11 @@ describe("the band row (T-2.1)", () => {
       expect(row?.props?.flexDirection).toBe("column");
       expect(keyed(row, "aih-band:indicators")?.props?.flexDirection).toBe("row");
       expect(keyed(row, "aih-toggle")?.type).toBe("Button");
-      const chip = keyed(row, "chip:reload:beads-ui");
-      expect(textOf(chip)).toBe("⟳ reload beads-ui waits on a draft next in 2m");
+      const chip = keyed(row, "chip:reload:magist");
+      expect(textOf(chip)).toBe("⟳ reload magist waits on a draft next in 2m");
       await w.clock.advance(31_000);
-      expect(textOf(keyed(await drawnBand($, surface), "chip:reload:beads-ui"))).toBe(
-        "⟳ reload beads-ui waits on a draft next in 59s",
+      expect(textOf(keyed(await drawnBand($, surface), "chip:reload:magist"))).toBe(
+        "⟳ reload magist waits on a draft next in 59s",
       );
     });
 
@@ -132,7 +132,7 @@ describe("the band row (T-2.1)", () => {
 
     test(`should draw every chip dim with the contract's written time once the clock passes next_tick_at plus stale_after_seconds (${surface})`, async ($, on) => {
       const w = await started($, on, surface, { contract: waitingDraft });
-      const live = keyed(await drawnBand($, surface), "chip:reload:beads-ui");
+      const live = keyed(await drawnBand($, surface), "chip:reload:magist");
       expect(live?.props?.dimColor === true).toBe(false);
 
       await w.clock.advance(7 * 60_000 + 1_000);

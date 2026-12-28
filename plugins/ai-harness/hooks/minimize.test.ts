@@ -75,7 +75,7 @@ describe("minimize and maximize", () => {
 
     await ui.press({ key: "aih-maximize" });
 
-    expect(keyed(await row.drawn(), "chip:reload:beads-ui")).toBeDefined();
+    expect(keyed(await row.drawn(), "chip:reload:magist")).toBeDefined();
     expect(keyed(await ui.drawn(), "view:reloads")).toBeDefined();
 
     await ui.press({ key: "aih-minimize" });
@@ -95,7 +95,7 @@ describe("minimize and maximize", () => {
     await $.command.run(aih("max"));
 
     const tree = keyed(await row.drawn(), BAND_KEY);
-    expect(keyed(tree, "chip:reload:beads-ui")).toBeDefined();
+    expect(keyed(tree, "chip:reload:magist")).toBeDefined();
     expect(keyed(tree, "aih-minimize")).toBeDefined();
   });
 

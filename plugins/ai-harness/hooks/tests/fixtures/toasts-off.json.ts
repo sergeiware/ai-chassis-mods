@@ -31,7 +31,7 @@ export default {
     }
   },
   "targets": {
-    "beads-ui": {
+    "magist": {
       "installed": "0.17.0 419193c",
       "last_refresh_at": "2026-10-25T14:28:00Z",
       "last_refresh_result": "up-to-date"
@@ -56,10 +56,10 @@ export default {
           "detail": {}
         },
         {
-          "id": "reload:beads-ui",
+          "id": "reload:magist",
           "kind": "reload",
           "mechanism": "session-reload",
-          "label": "reload beads-ui",
+          "label": "reload magist",
           "command": "/reload-plugins",
           "state": "verified",
           "blocked_on": null,

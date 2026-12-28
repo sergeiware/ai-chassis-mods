@@ -90,8 +90,8 @@ describe("the pane (T-2.2)", () => {
       expect(w.opened.map((open) => open.id)).toEqual([PANE_ID]);
       expect(keyed(tree, "view:armed")).toBeDefined();
       expect(sections(tree)).toEqual(["section:this", `section:${OTHER_ID}`]);
-      const own = textOf(keyed(tree, `row:${SESSION_ID}:reload:beads-ui`));
-      expect(own).toContain("reload beads-ui: waiting");
+      const own = textOf(keyed(tree, `row:${SESSION_ID}:reload:magist`));
+      expect(own).toContain("reload magist: waiting");
       expect(own).toContain("waits on a draft (composer-nonempty)");
       expect(own).toContain("next in 2m");
       expect(own).toContain("loaded: 0.16.0");
@@ -107,7 +107,7 @@ describe("the pane (T-2.2)", () => {
       const w = await started($, on, surface, { contract: many });
       const row = await band($, surface);
 
-      await row.press({ key: "chip:reload:beads-ui" });
+      await row.press({ key: "chip:reload:magist" });
       const ui = await pane($, surface);
       expect(keyed(await ui.drawn(), "view:reloads")).toBeDefined();
 
@@ -125,10 +125,10 @@ describe("the pane (T-2.2)", () => {
       const tree = await ui.drawn();
 
       expect(textOf(keyed(tree, "targets"))).toContain(
-        "beads-ui: installed 0.17.0 419193c, last refresh up-to-date at 14:28Z",
+        "magist: installed 0.17.0 419193c, last refresh up-to-date at 14:28Z",
       );
-      expect(textOf(keyed(tree, `row:${SESSION_ID}:reload:beads-ui`))).toContain(
-        "reload beads-ui: waiting",
+      expect(textOf(keyed(tree, `row:${SESSION_ID}:reload:magist`))).toContain(
+        "reload magist: waiting",
       );
     });
 
@@ -160,8 +160,8 @@ describe("the pane (T-2.2)", () => {
       await ui.press({ key: "refresh" });
 
       expect(w.runs).toEqual([REFRESH]);
-      expect(textOf(keyed(await ui.drawn(), `row:${SESSION_ID}:reload:beads-ui`))).toContain(
-        "reload beads-ui: verified",
+      expect(textOf(keyed(await ui.drawn(), `row:${SESSION_ID}:reload:magist`))).toContain(
+        "reload magist: verified",
       );
     });
 

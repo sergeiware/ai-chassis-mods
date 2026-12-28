@@ -22,7 +22,7 @@ export const REFRESH = "ai-harness indicators snapshot";
 
 /**
  * One load of the hooks module per test is most of a test's time, and on a loaded host it can
- * pass `claude plugin test`'s 5000 ms default (beads-ui measured up to 10.5 s at load 50), so
+ * pass `claude plugin test`'s 5000 ms default (magist measured up to 10.5 s at load 50), so
  * every test here gets 20 s unless it names its own options.
  */
 export const HOOKS_TIMEOUT_MS = 20_000;
