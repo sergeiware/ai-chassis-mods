@@ -26,6 +26,11 @@
       "name": "codex-runs",
       "source": "./plugins/codex-runs",
       "description": "The cx (Codex) runs this session started, above the prompt and in a pane: verdict, runtime, result path and a token-checked stop command"
+    },
+    {
+      "name": "lean-skills",
+      "source": "./plugins/lean-skills",
+      "description": "Replaces restored post-compaction skill bodies with one-line pointers and drops deleted or retired skills"
     }
   ]
 }

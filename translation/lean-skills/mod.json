@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "lean-skills",
+  "effects": [
+    "read-state",
+    "session-command"
+  ],
+  "behaviors": [
+    {
+      "id": "compact-invoked-skills-and-drop-stale",
+      "requires": [
+        "compact-invoked-skills-and-drop-stale"
+      ],
+      "effects": [
+        "read-state"
+      ]
+    },
+    {
+      "id": "recent-skill-budget-and-opt-out",
+      "requires": [
+        "recent-skill-budget-and-opt-out"
+      ],
+      "effects": [
+        "read-state",
+        "session-command"
+      ]
+    }
+  ],
+  "shared": {},
+  "targets": {
+    "claude": {
+      "profile": "translation/lean-skills/claude.json",
+      "files": {
+        ".claude-plugin/plugin.json": "plugins/lean-skills/.claude-plugin/plugin.json",
+        "ALLOWLIST.toml": "plugins/lean-skills/ALLOWLIST.toml",
+        "hooks/hooks.json": "plugins/lean-skills/hooks/hooks.json",
+        "hooks/register.ts": "plugins/lean-skills/hooks/register.ts",
+        "tests/lean-skills.test.ts": "plugins/lean-skills/tests/lean-skills.test.ts"
+      }
+    },
+    "pi": {
+      "profile": "translation/lean-skills/pi.json",
+      "files": {}
+    }
+  }
+}

@@ -11,6 +11,7 @@ draws its unavailable state or nothing at all, and makes no call.
 | `gmail-inbox` | A released-mail summary and draft status above the prompt, an optional pane | the mail pane contract |
 | `compact-guard` | Nothing; it runs `/compact` or one slash command in its own session | the compact request and inject files |
 | `codex-runs` | The cx (Codex) runs this session started, above the prompt and in a pane, toasts | `cx-run/v2` records and the `cx-runs/v1` listing |
+| `lean-skills` | Nothing; it rewrites post-compaction `invoked_skills` attachments to one-line pointers | local `SKILL.md` files for invoked skills |
 
 ## Install
 
@@ -20,6 +21,7 @@ claude plugin install ai-harness@ai-chassis-mods
 claude plugin install gmail-inbox@ai-chassis-mods
 claude plugin install compact-guard@ai-chassis-mods
 claude plugin install codex-runs@ai-chassis-mods
+claude plugin install lean-skills@ai-chassis-mods
 ```
 
 Install only the plugins you want. `claude plugin disable <name>@ai-chassis-mods` turns one off.

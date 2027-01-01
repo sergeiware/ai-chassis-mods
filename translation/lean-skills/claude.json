@@ -1,0 +1,8 @@
+{
+  "target": "claude",
+  "api": "2.1.345",
+  "capabilities": {
+    "compact-invoked-skills-and-drop-stale": "claude plugin test plugins/lean-skills",
+    "recent-skill-budget-and-opt-out": "claude plugin test plugins/lean-skills"
+  }
+}
