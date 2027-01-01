@@ -23,7 +23,7 @@ import {
 
 type Surface = (typeof SURFACES)[number];
 
-/** Why each Button of `tree` lacks the affordance (design § Surfaces, beads-ui D-43). */
+/** Why each Button of `tree` lacks the affordance (design § Surfaces, magist D-43). */
 function affordanceProblems(tree: unknown, surface: Surface): string[] {
   const problems: string[] = [];
   for (const frame of nodes(tree)) {

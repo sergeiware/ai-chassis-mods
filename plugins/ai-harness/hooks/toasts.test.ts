@@ -7,7 +7,7 @@ import toastsOff from "./tests/fixtures/toasts-off.json.js";
 import waitingDraft from "./tests/fixtures/waiting-draft.json.js";
 import { SESSION, SESSION_ID, test, type WorldOptions, world } from "./tests/world.js";
 
-const DRAFT_TOAST = "reload beads-ui is waiting for the prompt box to clear";
+const DRAFT_TOAST = "reload magist is waiting for the prompt box to clear";
 const TOASTED = `toasted:${SESSION_ID}`;
 
 async function started($: Engine, on: On, options: WorldOptions = {}) {
@@ -27,13 +27,13 @@ describe("toasts (T-2.3)", () => {
     await w.clock.advance(6_000);
 
     expect(w.toasts).toEqual([DRAFT_TOAST]);
-    expect(w.store.get(TOASTED)).toEqual(["reload:beads-ui|draft"]);
+    expect(w.store.get(TOASTED)).toEqual(["reload:magist|draft"]);
   });
 
   test("should not toast an entry id again after a hooks reload when the session's store holds it", async ($, on) => {
     const w = await started($, on, {
       contract: waitingDraft,
-      stored: { [TOASTED]: ["reload:beads-ui|draft"] },
+      stored: { [TOASTED]: ["reload:magist|draft"] },
     });
 
     await w.clock.advance(6_000);
@@ -52,7 +52,7 @@ describe("toasts (T-2.3)", () => {
 
     expect(w.toasts).toEqual([
       DRAFT_TOAST,
-      "reload beads-ui: verified",
+      "reload magist: verified",
       "reload ai-harness: gave up",
     ]);
   });

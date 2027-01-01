@@ -193,7 +193,7 @@ describe("message toasts and the chip (T-3.2)", () => {
         .filter((node) => node.type === "Button" && String(node.props?.key).startsWith("chip:"))
         .map((node) => textOf(node));
 
-      expect(chips).toEqual(["⟳ reload beads-ui waits on a draft next in 2m"]);
+      expect(chips).toEqual(["⟳ reload magist waits on a draft next in 2m"]);
       expect(drawnChip(tree)).toBe("⁂ 2 broadcast helper-1@host-alpha just now");
     });
 

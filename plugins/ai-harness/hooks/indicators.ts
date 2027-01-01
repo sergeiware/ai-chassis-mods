@@ -73,7 +73,7 @@ export interface Binding {
 const toastedKey = (session: string) => `toasted:${session}`;
 const offKey = (session: string) => `off:${session}`;
 /**
- * Each session's chosen size, by session name (else id) as beads-ui keeps its band level, with
+ * Each session's chosen size, by session name (else id) as magist keeps its band level, with
  * the `display.collapsed` it was chosen under: a new default replaces it at the next redraw.
  */
 export const SIZE_KEY = "band-size";

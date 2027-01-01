@@ -8,7 +8,7 @@ import waitingDraft from "./tests/fixtures/waiting-draft.json.js";
 import { keyed } from "./tests/tree.js";
 import { aih, BAND_PROPS, SESSION, SESSION_ID, test, VIEWPORT, world } from "./tests/world.js";
 
-const DRAFT_TOAST = "reload beads-ui is waiting for the prompt box to clear";
+const DRAFT_TOAST = "reload magist is waiting for the prompt box to clear";
 
 const drawnBand = async ($: Engine) =>
   (
@@ -70,13 +70,13 @@ describe("the status line where no band is drawn (T-2.5)", () => {
     await $.session.start({ ...SESSION, surface: "vscode" });
     await w.clock.settle();
 
-    expect(w.statuses).toEqual(["ai-harness: ⟳ reload beads-ui waits on a draft next in 2m"]);
+    expect(w.statuses).toEqual(["ai-harness: ⟳ reload magist waits on a draft next in 2m"]);
 
     w.write(otherOnly);
     await w.clock.advance(6_000);
 
     expect(w.statuses).toEqual([
-      "ai-harness: ⟳ reload beads-ui waits on a draft next in 2m",
+      "ai-harness: ⟳ reload magist waits on a draft next in 2m",
       undefined,
     ]);
   });
