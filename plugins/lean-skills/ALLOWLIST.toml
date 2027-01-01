@@ -1,0 +1,3 @@
+hooks = ["command.run", "prompt.attachment", "session.compact", "session.start", "skill.prompt"]
+calls = ["command.register", "env.get", "fs.exists", "fs.read"]
+env_reads = ["HOME", "LEAN_SKILLS", "USERPROFILE"]

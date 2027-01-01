@@ -25,6 +25,12 @@
       "manifest": "plugins/codex-runs/.claude-plugin/plugin.json",
       "paths": ["plugins/codex-runs/"],
       "ignore": ["*.test.ts", "*/tests/*"]
+    },
+    {
+      "name": "lean-skills",
+      "manifest": "plugins/lean-skills/.claude-plugin/plugin.json",
+      "paths": ["plugins/lean-skills/"],
+      "ignore": ["*.test.ts", "*/tests/*"]
     }
   ]
 }

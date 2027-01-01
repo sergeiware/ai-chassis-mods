@@ -35,6 +35,13 @@
         "draft-preserving-actions",
         "toasts-and-timer-teardown"
       ]
+    },
+    "lean-skills": {
+      "manifest": "translation/lean-skills/mod.json",
+      "behaviors": [
+        "compact-invoked-skills-and-drop-stale",
+        "recent-skill-budget-and-opt-out"
+      ]
     }
   }
 }
